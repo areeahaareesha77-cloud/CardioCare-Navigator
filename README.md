@@ -1,23 +1,10 @@
-# CardioCare Navigator - Heart Disease Risk Prediction
-
-**Submitted By:** Areesha Ashfaq (BSAI-3C)  
-**Submitted To:** Izza Yaqoob  
-**Course:** Programming for AI — Theory Assignment #2  
-
----
-
+# CardioCare Navigator - Heart Disease Risk Prediction  
 ## 1. Project Overview
 **CardioCare Navigator** is an interactive machine learning web dashboard developed using **Python**, **Streamlit**, and **SQLite**. It is designed to identify individuals at elevated risk of cardiovascular disease for early medical screening using clinical indicators such as blood pressure, cholesterol, chest pain type, fasting blood sugar, and maximum heart rate.
-
----
-
 ## 2. Dataset Information
 - **Dataset:** Heart Disease Dataset
 - **Source:** UCI Machine Learning Repository
 - **Problem Type:** Machine Learning Classification
-
----
-
 ## 3. Features Implemented (Assignment 2 Scope)
 - **User Authentication:** Separate **Sign Up** and **Login** workflows backed by an **SQLite** database (`database/cardiocare.db`).
 - **Password Security:** Passwords are hashed using **SHA-256** with salting before storage (no plain-text passwords).
@@ -25,9 +12,6 @@
 - **Patient Risk Prediction:** Interactive clinical form generating simulated risk scores, risk categories, and gauge visualizations.
 - **Sample Visualizations:** Interactive Plotly charts analyzing age distribution, chest pain types, blood pressure, and cholesterol.
 - **Dataset Overview & History:** Preview of UCI Heart Disease features, summary statistics, and SQLite-backed user assessment logs.
-
----
-
 ## 4. Folder Structure
 ```text
 CardioCare_Navigator/
@@ -44,9 +28,6 @@ CardioCare_Navigator/
 │   └── risk_simulator.py      
 └── data/
     └── uci_heart_sample.csv   
-```
-
----
 
 ## 5. Installation & Execution Steps
 
