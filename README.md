@@ -5,7 +5,7 @@
 - **Dataset:** Heart Disease Dataset
 - **Source:** UCI Machine Learning Repository
 - **Problem Type:** Machine Learning Classification
-## 3. Features Implemented (Assignment 2 Scope)
+## 3. Features Implemented
 - **User Authentication:** Separate **Sign Up** and **Login** workflows backed by an **SQLite** database (`database/cardiocare.db`).
 - **Password Security:** Passwords are hashed using **SHA-256** with salting before storage (no plain-text passwords).
 - **Home Dashboard:** Project summary, key metrics, and workflow overview.
