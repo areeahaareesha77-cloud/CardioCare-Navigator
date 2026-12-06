@@ -31,19 +31,19 @@
 ## 4. Folder Structure
 ```text
 CardioCare_Navigator/
-├── app.py                     # Main Streamlit application entry point
-├── requirements.txt           # Python dependencies
-├── README.md                  # Project documentation
-├── .gitignore                 # Excludes venv, local SQLite DB, and .env files
-├── .env.example               # Example environment configuration
+├── app.py                    
+├── requirements.txt          
+├── README.md               
+├── .gitignore                
+├── .env.example           
 ├── database/
 │   ├── __init__.py
-│   └── db_manager.py          # SQLite connection, schema setup, hashing & queries
+│   └── db_manager.py         
 ├── utils/
 │   ├── __init__.py
-│   └── risk_simulator.py      # Simulated risk scoring & sample UCI data generator
+│   └── risk_simulator.py      
 └── data/
-    └── uci_heart_sample.csv   # Sample clinical dataset
+    └── uci_heart_sample.csv   
 ```
 
 ---
